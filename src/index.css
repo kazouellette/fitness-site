@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@layer components {
+  .btn-primary {
+    @apply px-4 py-2 bg-blue-500 text-white rounded-xl font-medium transition-all duration-200 hover:scale-105 hover:shadow-lg active:scale-95;
+  }
+
+  .btn-secondary {
+    @apply px-4 py-2 border border-gray-300 text-gray-900 rounded-xl font-medium transition-all duration-200 hover:bg-gray-50 active:bg-gray-100;
+  }
+
+  .card {
+    @apply bg-white rounded-xl p-6 shadow-sm hover:shadow-md transition-shadow duration-300;
+  }
+}
+
+* {
+  color-scheme: light;
+}
+
+body {
+  margin: 0;
+  background: #f9f9f9;
+}
+
+#root {
+  min-height: 100vh;
+  width: 100%;
+}

@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(npx tailwindcss *)",
+      "Bash(cat)",
+      "Bash(npm run *)",
+      "Bash(npx playwright *)",
+      "Bash(chmod +x /tmp/verify-app.sh)",
+      "Bash(/tmp/verify-app.sh)"
+    ]
+  }
+}
